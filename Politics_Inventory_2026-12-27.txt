@@ -1,0 +1,850 @@
+POLITICS INVENTORY — 2026-12-27
+Distinct byte-states across the workspace, copies counted, states never merged.
+
+3604272 bytes  sha256 58de0f27cf81cf0093a89455f0b29e86a4266fe7fe26f516c359d5bf2b65ff30  copies: 1
+    /home/hatch/workspace/user/files/Politics-revision-Aug17.zip
+
+1626262 bytes  sha256 4ea207060cdbfad24fab6d7aa34c2142bcf4ad59dca7af6b28b885ee056da990  copies: 9
+    /home/hatch/workspace/google-legal-153737624/extract_001g/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master (revisions 0-127)
+    /home/hatch/workspace/google-legal-153737624/extract_001i/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master (revisions 0-127)
+    /home/hatch/workspace/google-legal-153737624/extract_002p/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master (revisions 0-127)
+    /home/hatch/workspace/google-legal-153737624/extract_003f/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master (revisions 0-127)
+    /home/hatch/workspace/google-legal-153737624/extract_003n/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master (revisions 0-127)
+    /home/hatch/workspace/google-legal-153737624/extract_004m/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master (revisions 0-127)
+    /home/hatch/workspace/google-legal-153737624/extract_005/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master (revisions 0-127)
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_001_1Uoz/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master (revisions 0-127)
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master (revisions 0-127)
+
+1326223 bytes  sha256 172b7cf57627289335ba218dc5c68cf0ebf1b6e58036e479701dd2d3e428a1b3  copies: 9
+    /home/hatch/workspace/google-legal-153737624/extract_001g/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation  (revisions 0-33)
+    /home/hatch/workspace/google-legal-153737624/extract_001r/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation  (revisions 0-33)
+    /home/hatch/workspace/google-legal-153737624/extract_001y/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation  (revisions 0-33)
+    /home/hatch/workspace/google-legal-153737624/extract_002d/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation  (revisions 0-33)
+    /home/hatch/workspace/google-legal-153737624/extract_002x/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation  (revisions 0-33)
+    /home/hatch/workspace/google-legal-153737624/extract_003c/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation  (revisions 0-33)
+    /home/hatch/workspace/google-legal-153737624/extract_004o/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation  (revisions 0-33)
+    /home/hatch/workspace/google-legal-153737624/extract_005q/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation  (revisions 0-33)
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation  (revisions 0-33)
+
+1183976 bytes  sha256 008a3ece9c39795e4054af45690e5b23bdbf26abc2b728a2d948878874fab712  copies: 9
+    /home/hatch/workspace/google-legal-153737624/extract_002d/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master (revisions 0-22)
+    /home/hatch/workspace/google-legal-153737624/extract_003c/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master (revisions 0-22)
+    /home/hatch/workspace/google-legal-153737624/extract_005/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master (revisions 0-22)
+    /home/hatch/workspace/google-legal-153737624/extract_005q/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master (revisions 0-22)
+    /home/hatch/workspace/google-legal-153737624/extract_005t/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master (revisions 0-22)
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_001_1Uoz/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master (revisions 0-22)
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_002_1UWF/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master (revisions 0-22)
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_005_1h0g/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master (revisions 0-22)
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master (revisions 0-22)
+
+1081917 bytes  sha256 dc9af06d585e80895f6a1c4fef7bcf4e8ce4254efa692eea0b2f3335f0635dca  copies: 3
+    /home/hatch/workspace/user/files/HUMAN_POLITICS___Working_Master_167_rtfr.docx
+    /home/hatch/workspace/your_files/XML_Strip_Batch_05_Packet_2026-12-24/batch_05/0428__HUMAN_POLITICS___Working_Master_167_rtfr.docx
+    /home/hatch/workspace/your_files/XML_Strip_Batches_Staged/batch_05/0428__HUMAN_POLITICS___Working_Master_167_rtfr.docx
+
+1081917 bytes  sha256 415d8b867e058d3ff3a3e8e1b2c3f241728b4a11e1c3df91f28598f686325674  copies: 3
+    /home/hatch/workspace/user/files/HUMAN_POLITICS___Working_Master_241_v88w.docx
+    /home/hatch/workspace/your_files/XML_Strip_Batch_05_Packet_2026-12-24/batch_05/0429__HUMAN_POLITICS___Working_Master_241_v88w.docx
+    /home/hatch/workspace/your_files/XML_Strip_Batches_Staged/batch_05/0429__HUMAN_POLITICS___Working_Master_241_v88w.docx
+
+1081420 bytes  sha256 5bca795975076e3825344e30d2de2d0ff98e040e090ba76ac11f9d2831065681  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_002p/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master__vfedbe235
+
+1081419 bytes  sha256 c78d8696807faf49c7e50fa8d6969a22f2d94ca939e4582ea4310e0327ebbd38  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_003n/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master__vdcc56961
+
+1081419 bytes  sha256 7e7f6e11c94d3ab63be2a9736fcea93a18d06aa105f57afeb456f7961d355a28  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_005q/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master__v8ffcbdbc
+
+1081418 bytes  sha256 e2731d00b2dadb210094933f4c4393f3c567dff7d1372bbda13d8f9784e3ea03  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_004v/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master__va12390d5
+
+1081418 bytes  sha256 9be4723a75b389f34680b4eb64deeaa4fd721792cc945f2fdb1f7f04b6ab613c  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_001s/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master
+
+1081417 bytes  sha256 a7026026c01334a16f1e11a40e66847c41d200a0e1cf9e72d3c96c769c7b0ccc  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_002x/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master__v8841f05f
+
+1081416 bytes  sha256 61a5de12cc873009fa8b0b627297a523c1292c901e711f97dd67562b72a67dc9  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_005t/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master__vfaf750e2
+
+1081415 bytes  sha256 50431363924a1abe87369aa810a0dd914cc3b2cbc59b22e85e95c16d161558ee  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_002_1UWF/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master__vbaa6e106
+
+646098 bytes  sha256 21dff0305b2792d319e61be00e3d5eb00f726da9eec4895c3e2a8bb0685e8a32  copies: 24
+    /home/hatch/workspace/drive-zips/work/Basket_Series_Canonical_Bundle/workspace/user/files/Politics_administration_investigation.pdf
+    /home/hatch/workspace/drive_open/Basket Series Canonical Bundle/workspace/user/files/Politics_administration_investigation.pdf
+    /home/hatch/workspace/google-legal-153737624/extract_001y/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation .pdf
+    /home/hatch/workspace/google-legal-153737624/extract_002d/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation -at-2026-08-17T21_39_21Z-pinned.pdf
+    /home/hatch/workspace/google-legal-153737624/extract_002p/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation -at-2026-08-17T21_39_21Z-pinned.pdf
+    /home/hatch/workspace/google-legal-153737624/extract_002x/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation -at-2026-08-17T21_39_21Z-pinned.pdf
+    /home/hatch/workspace/google-legal-153737624/extract_002x/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation .pdf
+    /home/hatch/workspace/google-legal-153737624/extract_003f/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation .pdf
+    /home/hatch/workspace/google-legal-153737624/extract_003n/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation .pdf
+    /home/hatch/workspace/google-legal-153737624/extract_004e/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation -at-2026-08-17T21_39_21Z-pinned.pdf
+    /home/hatch/workspace/google-legal-153737624/extract_004o/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation -at-2026-08-17T21_39_21Z-pinned.pdf
+    /home/hatch/workspace/google-legal-153737624/extract_004o/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation .pdf
+    /home/hatch/workspace/google-legal-153737624/extract_005j/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation -at-2026-08-17T21_39_21Z-pinned.pdf
+    /home/hatch/workspace/google-legal-153737624/extract_005j/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation .pdf
+    /home/hatch/workspace/google-legal-153737624/extract_005q/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation -at-2026-08-17T21_39_21Z-pinned.pdf
+    /home/hatch/workspace/google-legal-153737624/extract_005t/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation .pdf
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_002_1UWF/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation -at-2026-08-17T21_39_21Z-pinned.pdf
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_005_1h0g/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation .pdf
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation -at-2026-08-17T21_39_21Z-pinned.pdf
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation .pdf
+    /home/hatch/workspace/repos_mirror/Randomdump/Politics administration investigation .pdf
+    /home/hatch/workspace/user/files/Politics_administration_investigation.pdf
+    /home/hatch/workspace/user/files/Politics_administration_investigation__123_b6h2.pdf
+    /home/hatch/workspace/user/files/Politics_administration_investigation__575_9tb2.pdf
+
+596472 bytes  sha256 34317b30224fab039ced29fd023bcb9901b767ed32df5169e73ff7099dcfe992  copies: 1
+    /home/hatch/workspace/user/files/Monkey_politics_triple_helix-main_388_2s6o.zip
+
+353634 bytes  sha256 0f5b57ebbb5ce1f46da4409e649b40c0f08c2b49f57cd8fad088b9a3f3334321  copies: 6
+    /home/hatch/workspace/repos_mirror/September7th_reclaim_resin/MYTH - FOSSILIZED MONKEY POLITICS — Working Master.pdf
+    /home/hatch/workspace/user/files/MYTH_-_FOSSILIZED_MONKEY_POLITICS___Working_Master.pdf
+    /home/hatch/workspace/user/files/MYTH_-_FOSSILIZED_MONKEY_POLITICS___Working_Master_272_5ze9.pdf
+    /home/hatch/workspace/user/files/MYTH_-_FOSSILIZED_MONKEY_POLITICS___Working_Master_545_n2g5.pdf
+    /home/hatch/workspace/user/files/MYTH_-_FOSSILIZED_MONKEY_POLITICS___Working_Master_6_0aoc.pdf
+    /home/hatch/workspace/user/files/SR080--MYTH_-_FOSSILIZED_MONKEY_POLITICS___Working_Master.pdf
+
+341382 bytes  sha256 c3cec0ec4ec74d4e020e057a2bd7ce729c59e3a2615d7eb34d9e1793f527ac5d  copies: 9
+    /home/hatch/workspace/google-legal-153737624/extract_001s/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation -info.json
+    /home/hatch/workspace/google-legal-153737624/extract_002k/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation -info.json
+    /home/hatch/workspace/google-legal-153737624/extract_002p/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation -info.json
+    /home/hatch/workspace/google-legal-153737624/extract_003f/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation -info.json
+    /home/hatch/workspace/google-legal-153737624/extract_003n/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation -info.json
+    /home/hatch/workspace/google-legal-153737624/extract_004m/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation -info.json
+    /home/hatch/workspace/google-legal-153737624/extract_004v/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation -info.json
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_001_1Uoz/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation -info.json
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation -info.json
+
+329530 bytes  sha256 39ec48cedba3dce2aae5cbc6f5ab36399f69de59fc1b74b49295182569c56105  copies: 9
+    /home/hatch/workspace/google-legal-153737624/extract_001y/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-Politics administration investigation .pdf.png
+    /home/hatch/workspace/google-legal-153737624/extract_003f/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-Politics administration investigation .pdf.png
+    /home/hatch/workspace/google-legal-153737624/extract_003h/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-Politics administration investigation .pdf.png
+    /home/hatch/workspace/google-legal-153737624/extract_004e/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-Politics administration investigation .pdf.png
+    /home/hatch/workspace/google-legal-153737624/extract_004v/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-Politics administration investigation .pdf.png
+    /home/hatch/workspace/google-legal-153737624/extract_004w/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-Politics administration investigation .pdf.png
+    /home/hatch/workspace/google-legal-153737624/extract_005/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-Politics administration investigation .pdf.png
+    /home/hatch/workspace/google-legal-153737624/extract_005b/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-Politics administration investigation .pdf.png
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-Politics administration investigation .pdf.png
+
+292833 bytes  sha256 0bc9c84247a8793e88d5d3e71bb7f897cf1f178dcf2e39f3f8e129701a1844de  copies: 1
+    /home/hatch/workspace/goals/substrate-family-reunion/files/Gemini_Politics_ObjectID_Frame_2026-11-12.jpg
+
+291707 bytes  sha256 33e45ae46d5ccc46ef21dea07a1e9626a48b2b3d9ba9cb03b60f6b79fa023e25  copies: 5
+    /home/hatch/workspace/user/files/Myth_as_Fossilized_Monkey_Politics_184_sjav.PDF
+    /home/hatch/workspace/user/files/Myth_as_Fossilized_Monkey_Politics_237_pjcc.PDF
+    /home/hatch/workspace/user/files/Myth_as_Fossilized_Monkey_Politics_328_df4c.PDF
+    /home/hatch/workspace/user/files/Myth_as_Fossilized_Monkey_Politics_331_shsk.PDF
+    /home/hatch/workspace/user/files/Myth_as_Fossilized_Monkey_Politics_528_l46h.PDF
+
+284090 bytes  sha256 c162269e63cbd38865dae05303a5ece1db6a235ee8f74d2ffdaebeb4a20df9a1  copies: 10
+    /home/hatch/workspace/google-legal-153737624/extract_001aa/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_001i/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_001u/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_001y/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_001z/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_002x/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_003h/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_004e/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_004o/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master-info.json
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master-info.json
+
+279115 bytes  sha256 640720610ca6b7262e203d94aaeead2e97d93ba3ac7c46b48f4013cd93d6ebc4  copies: 9
+    /home/hatch/workspace/google-legal-153737624/extract_001g/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_001i/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_003l/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_004m/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_005b/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_005q/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_001_1Uoz/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_005_1h0g/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master-info.json
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master-info.json
+
+197966 bytes  sha256 85313a86419b73c97e022675b4e1d78bffd8a059ae59c23e08589004734f58a5  copies: 4
+    /home/hatch/workspace/user/files/myth-as-fossilized-monkey-politics_182_tzqu.pdf
+    /home/hatch/workspace/user/files/myth-as-fossilized-monkey-politics_233_iyrv.pdf
+    /home/hatch/workspace/user/files/myth-as-fossilized-monkey-politics_321_t87e.pdf
+    /home/hatch/workspace/user/files/myth-as-fossilized-monkey-politics_527_tg7o.pdf
+
+197084 bytes  sha256 bb3676fe57b0e6bb6376fc6d41fbb3f956cf8d94d2c39c73248f2266b07fefba  copies: 9
+    /home/hatch/workspace/google-legal-153737624/extract_001i/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-Politics administration investigation .png
+    /home/hatch/workspace/google-legal-153737624/extract_001y/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-Politics administration investigation .png
+    /home/hatch/workspace/google-legal-153737624/extract_002k/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-Politics administration investigation .png
+    /home/hatch/workspace/google-legal-153737624/extract_003l/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-Politics administration investigation .png
+    /home/hatch/workspace/google-legal-153737624/extract_003n/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-Politics administration investigation .png
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_001_1Uoz/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-Politics administration investigation .png
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_002_1_cE/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-Politics administration investigation .png
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_005_1h0g/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-Politics administration investigation .png
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-Politics administration investigation .png
+
+187906 bytes  sha256 1f1aada48c8335169d0c1845e1c250e9dcf05ca53f895814e012972b387ee11c  copies: 9
+    /home/hatch/workspace/google-legal-153737624/extract_002d/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/thumbnail-0-# Monkey Myth Matrix + Fossilized Monkey Politics.png
+    /home/hatch/workspace/google-legal-153737624/extract_004m/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/thumbnail-0-# Monkey Myth Matrix + Fossilized Monkey Politics.png
+    /home/hatch/workspace/google-legal-153737624/extract_004w/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/thumbnail-0-# Monkey Myth Matrix + Fossilized Monkey Politics.png
+    /home/hatch/workspace/google-legal-153737624/extract_005/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/thumbnail-0-# Monkey Myth Matrix + Fossilized Monkey Politics.png
+    /home/hatch/workspace/google-legal-153737624/extract_005j/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/thumbnail-0-# Monkey Myth Matrix + Fossilized Monkey Politics.png
+    /home/hatch/workspace/google-legal-153737624/extract_005q/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/thumbnail-0-# Monkey Myth Matrix + Fossilized Monkey Politics.png
+    /home/hatch/workspace/google-legal-153737624/extract_005t/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/thumbnail-0-# Monkey Myth Matrix + Fossilized Monkey Politics.png
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_005_1h0g/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/thumbnail-0-# Monkey Myth Matrix + Fossilized Monkey Politics.png
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/thumbnail-0-# Monkey Myth Matrix + Fossilized Monkey Politics.png
+
+185365 bytes  sha256 09a4e4f512885e0774821a208c2a7c4d8d3b688ce30615efcaea95f202ca37e1  copies: 9
+    /home/hatch/workspace/google-legal-153737624/extract_001r/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1 (revisions 0-1)
+    /home/hatch/workspace/google-legal-153737624/extract_001s/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1 (revisions 0-1)
+    /home/hatch/workspace/google-legal-153737624/extract_003n/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1 (revisions 0-1)
+    /home/hatch/workspace/google-legal-153737624/extract_004e/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1 (revisions 0-1)
+    /home/hatch/workspace/google-legal-153737624/extract_004m/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1 (revisions 0-1)
+    /home/hatch/workspace/google-legal-153737624/extract_005j/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1 (revisions 0-1)
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_001_1Uoz/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1 (revisions 0-1)
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_002_1_cE/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1 (revisions 0-1)
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1 (revisions 0-1)
+
+183037 bytes  sha256 249fb70612555fea8240a7709cc85d4329c6246c78a6ef3e3cefe725fa8f6d8e  copies: 9
+    /home/hatch/workspace/google-legal-153737624/extract_001s/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master (revisions 128-231)
+    /home/hatch/workspace/google-legal-153737624/extract_001u/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master (revisions 128-231)
+    /home/hatch/workspace/google-legal-153737624/extract_001y/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master (revisions 128-231)
+    /home/hatch/workspace/google-legal-153737624/extract_002k/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master (revisions 128-231)
+    /home/hatch/workspace/google-legal-153737624/extract_003c/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master (revisions 128-231)
+    /home/hatch/workspace/google-legal-153737624/extract_003n/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master (revisions 128-231)
+    /home/hatch/workspace/google-legal-153737624/extract_004w/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master (revisions 128-231)
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_005_1h0g/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master (revisions 128-231)
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master (revisions 128-231)
+
+174909 bytes  sha256 202d8046173f8d93daec9a36139f31e88b2bfe7b37ec80dd571cc097f910d230  copies: 33
+    /home/hatch/workspace/space-versions/the-gray-page/v232/tree/.space-build-cvm/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v232/tree/.space-build/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v232/tree/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v233/tree/.space-build-cvm/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v233/tree/.space-build/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v233/tree/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v234/tree/.space-build-cvm/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v234/tree/.space-build/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v234/tree/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v235/tree/.space-build-cvm/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v235/tree/.space-build/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v235/tree/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v236/tree/.space-build-cvm/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v236/tree/.space-build/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v236/tree/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v237/tree/.space-build-cvm/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v237/tree/.space-build/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v237/tree/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v238/tree/.space-build-cvm/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v238/tree/.space-build/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v238/tree/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v239/tree/.space-build-cvm/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v239/tree/.space-build/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v239/tree/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v240/tree/.space-build-cvm/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v240/tree/.space-build/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v240/tree/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v241/tree/.space-build-cvm/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v241/tree/.space-build/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/space-versions/the-gray-page/v241/tree/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/ts-spaces/the-gray-page/.space-build-cvm/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/ts-spaces/the-gray-page/.space-build/assets/frame-google-aimode-politics-01-diagnostic.png
+    /home/hatch/workspace/ts-spaces/the-gray-page/assets/frame-google-aimode-politics-01-diagnostic.png
+
+173746 bytes  sha256 ca4d374671879f63d859067436c61e57d030e871167a6a478cd0dbc8ab89e3a9  copies: 33
+    /home/hatch/workspace/space-versions/the-gray-page/v232/tree/.space-build-cvm/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v232/tree/.space-build/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v232/tree/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v233/tree/.space-build-cvm/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v233/tree/.space-build/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v233/tree/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v234/tree/.space-build-cvm/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v234/tree/.space-build/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v234/tree/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v235/tree/.space-build-cvm/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v235/tree/.space-build/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v235/tree/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v236/tree/.space-build-cvm/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v236/tree/.space-build/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v236/tree/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v237/tree/.space-build-cvm/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v237/tree/.space-build/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v237/tree/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v238/tree/.space-build-cvm/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v238/tree/.space-build/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v238/tree/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v239/tree/.space-build-cvm/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v239/tree/.space-build/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v239/tree/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v240/tree/.space-build-cvm/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v240/tree/.space-build/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v240/tree/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v241/tree/.space-build-cvm/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v241/tree/.space-build/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/space-versions/the-gray-page/v241/tree/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/ts-spaces/the-gray-page/.space-build-cvm/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/ts-spaces/the-gray-page/.space-build/assets/frame-google-aimode-politics-03-handling-repeat.png
+    /home/hatch/workspace/ts-spaces/the-gray-page/assets/frame-google-aimode-politics-03-handling-repeat.png
+
+169817 bytes  sha256 333698cf61a8372ca1fdc1f9466ce4f187160398577885b0988e6e81ef9c1ac3  copies: 9
+    /home/hatch/workspace/google-legal-153737624/extract_001s/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/thumbnail-0-MYTH + FOSSILIZED MONKEY POLITICS — Working Master.png
+    /home/hatch/workspace/google-legal-153737624/extract_001y/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/thumbnail-0-MYTH + FOSSILIZED MONKEY POLITICS — Working Master.png
+    /home/hatch/workspace/google-legal-153737624/extract_002p/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/thumbnail-0-MYTH + FOSSILIZED MONKEY POLITICS — Working Master.png
+    /home/hatch/workspace/google-legal-153737624/extract_003f/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/thumbnail-0-MYTH + FOSSILIZED MONKEY POLITICS — Working Master.png
+    /home/hatch/workspace/google-legal-153737624/extract_004e/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/thumbnail-0-MYTH + FOSSILIZED MONKEY POLITICS — Working Master.png
+    /home/hatch/workspace/google-legal-153737624/extract_004v/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/thumbnail-0-MYTH + FOSSILIZED MONKEY POLITICS — Working Master.png
+    /home/hatch/workspace/google-legal-153737624/extract_004w/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/thumbnail-0-MYTH + FOSSILIZED MONKEY POLITICS — Working Master.png
+    /home/hatch/workspace/google-legal-153737624/extract_005b/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/thumbnail-0-MYTH + FOSSILIZED MONKEY POLITICS — Working Master.png
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/thumbnail-0-MYTH + FOSSILIZED MONKEY POLITICS — Working Master.png
+
+162189 bytes  sha256 af1f85c64b753b778a2c18001d10df06286c20253acf7f1e062ccf8c244beef4  copies: 6
+    /home/hatch/workspace/user/files/Politics_Myth_Scripts_Investigation-main_12_g3kb.zip
+    /home/hatch/workspace/user/files/Politics_Myth_Scripts_Investigation-main_16_s7y9.zip
+    /home/hatch/workspace/user/files/Politics_Myth_Scripts_Investigation-main_554_dci1.zip
+    /home/hatch/workspace/user/files/Politics_Myth_Scripts_Investigation-main_564_fcps.zip
+    /home/hatch/workspace/user/files/Politics_Myth_Scripts_Investigation-main_573_dl6t.zip
+    /home/hatch/workspace/your_files/Shelved_Packages_2026-11-06/Politics_Myth_Scripts_Investigation-main_16_s7y9.zip
+
+157924 bytes  sha256 6316232cc02a96c1fd2e408361f513f41490d48323efdafa2cade8a9e75b3eee  copies: 9
+    /home/hatch/workspace/google-legal-153737624/extract_001g/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/thumbnail-0-# Restoration Politics.png
+    /home/hatch/workspace/google-legal-153737624/extract_001i/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/thumbnail-0-# Restoration Politics.png
+    /home/hatch/workspace/google-legal-153737624/extract_001r/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/thumbnail-0-# Restoration Politics.png
+    /home/hatch/workspace/google-legal-153737624/extract_001u/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/thumbnail-0-# Restoration Politics.png
+    /home/hatch/workspace/google-legal-153737624/extract_001y/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/thumbnail-0-# Restoration Politics.png
+    /home/hatch/workspace/google-legal-153737624/extract_002d/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/thumbnail-0-# Restoration Politics.png
+    /home/hatch/workspace/google-legal-153737624/extract_004o/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/thumbnail-0-# Restoration Politics.png
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_001_1Uoz/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/thumbnail-0-# Restoration Politics.png
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/thumbnail-0-# Restoration Politics.png
+
+155758 bytes  sha256 bd714e5e3d5ae8c15c65c76757004c91e5592b29fd6556a665bd68a80ae52244  copies: 33
+    /home/hatch/workspace/space-versions/the-gray-page/v232/tree/.space-build-cvm/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v232/tree/.space-build/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v232/tree/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v233/tree/.space-build-cvm/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v233/tree/.space-build/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v233/tree/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v234/tree/.space-build-cvm/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v234/tree/.space-build/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v234/tree/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v235/tree/.space-build-cvm/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v235/tree/.space-build/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v235/tree/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v236/tree/.space-build-cvm/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v236/tree/.space-build/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v236/tree/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v237/tree/.space-build-cvm/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v237/tree/.space-build/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v237/tree/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v238/tree/.space-build-cvm/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v238/tree/.space-build/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v238/tree/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v239/tree/.space-build-cvm/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v239/tree/.space-build/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v239/tree/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v240/tree/.space-build-cvm/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v240/tree/.space-build/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v240/tree/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v241/tree/.space-build-cvm/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v241/tree/.space-build/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/space-versions/the-gray-page/v241/tree/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/ts-spaces/the-gray-page/.space-build-cvm/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/ts-spaces/the-gray-page/.space-build/assets/frame-google-aimode-politics-02-handling.png
+    /home/hatch/workspace/ts-spaces/the-gray-page/assets/frame-google-aimode-politics-02-handling.png
+
+135182 bytes  sha256 bc1a6c6c4486ad31a0015d19c065d0e26ae0cf6a279326a20c6013260d5fd27f  copies: 2
+    /home/hatch/workspace/repos_mirror/Randomdump/Politics administration investigation .txt
+    /home/hatch/workspace/user/files/Politics_administration_investigation.txt
+
+133484 bytes  sha256 f222da1f31b4d741f7671ecef5c91935eb84ae8242b4a1efd4f7ed4d812209b3  copies: 2
+    /home/hatch/workspace/user/files/politics-administration-investigation--ce110787.txt
+    /home/hatch/workspace/user/files/politics-administration-investigation--ce110787__1.txt
+
+111138 bytes  sha256 6f41addb9a9dbd39b1383b625ce3e362e3c033b58fb36525a514d590f16dd551  copies: 2
+    /home/hatch/workspace/user/files/politics-administration-investigation--9886cde0.txt
+    /home/hatch/workspace/user/files/politics-administration-investigation--9886cde0__1.txt
+
+109303 bytes  sha256 07abdc8db6aa908343a8ba9db78207181e50130d12022e7fb8359d66f6c9356f  copies: 9
+    /home/hatch/workspace/google-legal-153737624/extract_003h/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/thumbnail-0-HUMAN POLITICS — Working Master.png
+    /home/hatch/workspace/google-legal-153737624/extract_003l/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/thumbnail-0-HUMAN POLITICS — Working Master.png
+    /home/hatch/workspace/google-legal-153737624/extract_004v/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/thumbnail-0-HUMAN POLITICS — Working Master.png
+    /home/hatch/workspace/google-legal-153737624/extract_005b/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/thumbnail-0-HUMAN POLITICS — Working Master.png
+    /home/hatch/workspace/google-legal-153737624/extract_005q/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/thumbnail-0-HUMAN POLITICS — Working Master.png
+    /home/hatch/workspace/google-legal-153737624/extract_005t/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/thumbnail-0-HUMAN POLITICS — Working Master.png
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_001_1Uoz/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/thumbnail-0-HUMAN POLITICS — Working Master.png
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_002_1UWF/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/thumbnail-0-HUMAN POLITICS — Working Master.png
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/thumbnail-0-HUMAN POLITICS — Working Master.png
+
+104844 bytes  sha256 3b92b0254eec1af51278b896052b05c861288a293abf6c6118395a26490dcb8c  copies: 9
+    /home/hatch/workspace/google-legal-153737624/extract_001g/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1.png
+    /home/hatch/workspace/google-legal-153737624/extract_002p/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1.png
+    /home/hatch/workspace/google-legal-153737624/extract_003c/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1.png
+    /home/hatch/workspace/google-legal-153737624/extract_004m/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1.png
+    /home/hatch/workspace/google-legal-153737624/extract_005/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1.png
+    /home/hatch/workspace/google-legal-153737624/extract_005b/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1.png
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_001_1Uoz/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1.png
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_002_1_cE/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1.png
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/thumbnail-0-POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1.png
+
+97627 bytes  sha256 bbeff2807f50e03a0729e518d71faa306cebbac2e6cdb68625ab58836ef41596  copies: 10
+    /home/hatch/workspace/google-legal-153737624/extract_001aa/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics (revisions 0-16)
+    /home/hatch/workspace/google-legal-153737624/extract_001g/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics (revisions 0-16)
+    /home/hatch/workspace/google-legal-153737624/extract_001i/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics (revisions 0-16)
+    /home/hatch/workspace/google-legal-153737624/extract_001r/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics (revisions 0-16)
+    /home/hatch/workspace/google-legal-153737624/extract_001s/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics (revisions 0-16)
+    /home/hatch/workspace/google-legal-153737624/extract_001z/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics (revisions 0-16)
+    /home/hatch/workspace/google-legal-153737624/extract_004w/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics (revisions 0-16)
+    /home/hatch/workspace/google-legal-153737624/extract_005c/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics (revisions 0-16)
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_002_1_cE/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics (revisions 0-16)
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics (revisions 0-16)
+
+86784 bytes  sha256 a92860b10df7a93d40512723f602bcaba3a35c61686d412a3a21daba11eaa0b3  copies: 6
+    /home/hatch/workspace/repos_mirror/September7th_reclaim_resin/# Restoration Politics.pdf
+    /home/hatch/workspace/user/files/Restoration_Politics.pdf
+    /home/hatch/workspace/user/files/SR009--__Restoration_Politics.pdf
+    /home/hatch/workspace/user/files/__Restoration_Politics_234_qxlc.pdf
+    /home/hatch/workspace/user/files/__Restoration_Politics_571_vis7.pdf
+    /home/hatch/workspace/user/files/__Restoration_Politics_574_60zc.pdf
+
+70448 bytes  sha256 f3abf6f5368a0f23badef385342b7b0c67da2be1f24626bae8b932995163ed01  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_005j/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation_
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation___v8676bd82
+
+70448 bytes  sha256 e4d27db7e334928d8193a79cf9d507101a565ded179ca216a31c38990623389d  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_002x/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation_
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation___v30492b83
+
+70448 bytes  sha256 e3f7dfa64b28a25877e8527c0339915856907178597e0c78349c9c3163598ebb  copies: 3
+    /home/hatch/workspace/google-legal-153737624/extract_001s/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation_
+    /home/hatch/workspace/google-legal-153737624/extract_005b/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation_
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation_
+
+70448 bytes  sha256 c52526494bc8d5d08841c340e04232c08fcf1ff5794bef9333435641ed125611  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_005q/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation_
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation___v12537e41
+
+70448 bytes  sha256 9e7a2d6a737f15a7e2511c9eb35ab1fcb7696cda6c3b68e3e69062dae1aff48e  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_004e/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation_
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation___ve0b36f4e
+
+70448 bytes  sha256 14e94c1fa9f4a35dbec2a034097b3c8b45b5e99159cf9bcefd8f9e42ddb028ef  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_002_1UWF/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation_
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation___v690c6152
+
+70448 bytes  sha256 026f4a45a160a430a0596ad18fe8793ff7dc460b0529fdfecad63c74d75912ac  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_002p/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation_
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation___va5c58a23
+
+63549 bytes  sha256 7f621c0cc2bef561628eec717cbfd84b89081599019e4890aad3feed3ca22300  copies: 9
+    /home/hatch/workspace/google-legal-153737624/extract_001i/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_001r/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_001u/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_002d/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_004e/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_004m/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_004o/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_004w/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1-info.json
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1-info.json
+
+62083 bytes  sha256 b4f59d6456c756f6d5497c381125f89f299d1547f5ee9097f352d41d4db8bbd3  copies: 6
+    /home/hatch/workspace/user/files/Politics_administration_investigation.docx
+    /home/hatch/workspace/user/files/Politics_administration_investigation__-_Copy.docx
+    /home/hatch/workspace/user/files/Politics_administration_investigation__-_Copy_176_l9hh.docx
+    /home/hatch/workspace/user/files/Politics_administration_investigation__66_p9as.docx
+    /home/hatch/workspace/your_files/XML_Strip_Batch_08_Packet_2026-12-25/batch_08/0708__Politics_administration_investigation__66_p9as.docx
+    /home/hatch/workspace/your_files/XML_Strip_Batches_Staged/batch_08/0708__Politics_administration_investigation__66_p9as.docx
+
+59789 bytes  sha256 b2bd64f4cfc80c67fd8ba2f0ebe7a8bb11a2f44a6f1d28e3a307ed399d0f3e45  copies: 9
+    /home/hatch/workspace/google-legal-153737624/extract_001g/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_003h/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_004m/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_004v/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_004w/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_005/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_005b/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_002_1_cE/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics-info.json
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics-info.json
+
+46865 bytes  sha256 69828f897a52f37839f57e19da6ed5aefcb3d8f68e2fd3a086e5b71a9b125855  copies: 7
+    /home/hatch/workspace/repos_mirror/September7th_reclaim_resin/# Monkey Myth Matrix - Fossilized Monkey Politics.pdf
+    /home/hatch/workspace/user/files/Monkey_Myth_Matrix_-_Fossilized_Monkey_Politics.pdf
+    /home/hatch/workspace/user/files/SR006--__Monkey_Myth_Matrix_-_Fossilized_Monkey_Politics.pdf
+    /home/hatch/workspace/user/files/__Monkey_Myth_Matrix_-_Fossilized_Monkey_Politics_238_ip4q.pdf
+    /home/hatch/workspace/user/files/__Monkey_Myth_Matrix_-_Fossilized_Monkey_Politics_546_059o.pdf
+    /home/hatch/workspace/user/files/__Monkey_Myth_Matrix_-_Fossilized_Monkey_Politics_570_qw3x.pdf
+    /home/hatch/workspace/user/files/__Monkey_Myth_Matrix_-_Fossilized_Monkey_Politics_5_miu6.pdf
+
+46659 bytes  sha256 7fba85762c5076e07fbe0e8bf36dcdc21e441c0f1905eafb8573485b9de82387  copies: 26
+    /home/hatch/workspace/drive-zips/work/Basket_Series_Canonical_Bundle/workspace/user/files/Politics-recovered-Aug17-revision.txt
+    /home/hatch/workspace/drive-zips/work/Basket_Series_Canonical_Bundle/workspace/user/files/Politics-revision-Aug17.txt
+    /home/hatch/workspace/drive_open/Basket Series Canonical Bundle/workspace/user/files/Politics-recovered-Aug17-revision.txt
+    /home/hatch/workspace/drive_open/Basket Series Canonical Bundle/workspace/user/files/Politics-revision-Aug17.txt
+    /home/hatch/workspace/drive_open/evidence-ledger-site-v26/evidence-ledger-site-v26/sources/63-Politics-revision-Aug17.txt
+    /home/hatch/workspace/intake/repos_2026-11-24_batch5/Adversarial-review-2026-09-20/Politics-revision-Aug17.txt
+    /home/hatch/workspace/intake/repos_2026-11-24_batch6/evidence-ledger-site-v26/sources/63-Politics-revision-Aug17.txt
+    /home/hatch/workspace/repos_mirror/losters/Politics-recovered-Aug17-revision.txt
+    /home/hatch/workspace/security_open/ledger_v20/evidence-ledger-site-v20/sources/63-Politics-revision-Aug17.txt
+    /home/hatch/workspace/security_open/ledger_v23/evidence-ledger-site-v23/sources/63-Politics-revision-Aug17.txt
+    /home/hatch/workspace/user/files/085-Recovered_Drive-Politics-recovered-Aug17-revision.txt
+    /home/hatch/workspace/user/files/63-Politics-revision-Aug17_553_lb1j.txt
+    /home/hatch/workspace/user/files/63-Politics-revision-Aug17_614_ee8o.txt
+    /home/hatch/workspace/user/files/P-Politics-recovered-Aug17-revision.txt
+    /home/hatch/workspace/user/files/Politics-recovered-Aug17-revision.txt
+    /home/hatch/workspace/user/files/Politics-recovered-Aug17-revision_229_xna5.txt
+    /home/hatch/workspace/user/files/Politics-recovered-Aug17-revision_410_izu0.txt
+    /home/hatch/workspace/user/files/Politics-recovered-Aug17-revision_568_bnmf.txt
+    /home/hatch/workspace/user/files/Politics-revision-Aug17.txt
+    /home/hatch/workspace/user/files/Politics-revision-Aug17_222_b42h.txt
+    /home/hatch/workspace/user/files/Politics-revision-Aug17_228_wqd9.txt
+    /home/hatch/workspace/user/files/Politics-revision-Aug17_521_lfix.txt
+    /home/hatch/workspace/user/files/Politics-revision-Aug17_562_0ndo.txt
+    /home/hatch/workspace/user/files/Politics-revision-Aug17__1__231_3o6w.txt
+    /home/hatch/workspace/user/files/Politics-revision-Aug17__1__408_hrg2.txt
+    /home/hatch/workspace/user/files/evidence_ledger_site_v23/sources/63-Politics-revision-Aug17.txt
+
+45281 bytes  sha256 6b6b79dc8ded09eeed67f17ebdc9de394b4017a55edeae552ec45ad01ea8413c  copies: 9
+    /home/hatch/workspace/google-legal-153737624/extract_001y/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_002d/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_002p/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_002x/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_003f/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_003l/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_004e/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_005j/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics-info.json
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics-info.json
+
+45034 bytes  sha256 5d82845be50c4e48e1a9a9da5d757cbaaa45e27e3245ee2c14fa739e3b187a8b  copies: 10
+    /home/hatch/workspace/google-legal-153737624/extract_001aa/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation .pdf-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_001u/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation .pdf-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_001z/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation .pdf-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_002x/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation .pdf-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_003h/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation .pdf-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_003l/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation .pdf-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_004e/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation .pdf-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_004v/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation .pdf-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_002_1UWF/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation .pdf-info.json
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/Politics administration investigation .pdf-info.json
+
+41610 bytes  sha256 5ab5d5eb4b4b729ee6fbba961c177a491c69d58f62567f95e80820fed71619ae  copies: 2
+    /home/hatch/workspace/user/files/Monkeypolitics_79_qheu.md
+    /home/hatch/workspace/user/files/Monkeypolitics_84_wuwg.md
+
+41594 bytes  sha256 358138b7b799cdbf8b926d2f5e7c3efdbdc53b857167d1bcf50c3d46c00d83ab  copies: 26
+    /home/hatch/workspace/drive-zips/work/Basket_Series_Canonical_Bundle/workspace/user/files/FOSSILIZED_MONKEY_POLITICS.md
+    /home/hatch/workspace/drive_open/Basket Series Canonical Bundle/workspace/user/files/FOSSILIZED_MONKEY_POLITICS.md
+    /home/hatch/workspace/intake/repos_2026-11-24/Relational_poop_geometrics-main/FOSSILIZED_MONKEY_POLITICS.md
+    /home/hatch/workspace/intake/repos_2026-11-24_batch2/Investigation_safety_function-main/FOSSILIZED_MONKEY_POLITICS(13).md
+    /home/hatch/workspace/intake/repos_2026-11-24_batch2/Investigation_safety_function-main/FOSSILIZED_MONKEY_POLITICS.md
+    /home/hatch/workspace/intake/repos_2026-11-24_batch5/Archive_Review/source/FOSSILIZED_MONKEY_POLITICS(13).md
+    /home/hatch/workspace/intake/repos_2026-11-24_batch5/Archive_Review/source/FOSSILIZED_MONKEY_POLITICS.md
+    /home/hatch/workspace/intake/repos_2026-11-24_batch5/Complete_Review_All_Files/Archive_Review/source/FOSSILIZED_MONKEY_POLITICS(13).md
+    /home/hatch/workspace/intake/repos_2026-11-24_batch5/Complete_Review_All_Files/Archive_Review/source/FOSSILIZED_MONKEY_POLITICS.md
+    /home/hatch/workspace/intake/repos_2026-11-24_batch5/Investigation_safety_function-main/FOSSILIZED_MONKEY_POLITICS(13).md
+    /home/hatch/workspace/intake/repos_2026-11-24_batch5/Investigation_safety_function-main/FOSSILIZED_MONKEY_POLITICS.md
+    /home/hatch/workspace/repos_mirror/Investigation_safety_function/FOSSILIZED_MONKEY_POLITICS(13).md
+    /home/hatch/workspace/repos_mirror/Investigation_safety_function/FOSSILIZED_MONKEY_POLITICS.md
+    /home/hatch/workspace/repos_mirror/Necromancers_monkeys_and_scripts/FOSSILIZED_MONKEY_POLITICS(13).md
+    /home/hatch/workspace/repos_mirror/Necromancers_monkeys_and_scripts/Older/FOSSILIZED_MONKEY_POLITICS.md
+    /home/hatch/workspace/repos_mirror/Relational_poop_geometrics/FOSSILIZED_MONKEY_POLITICS.md
+    /home/hatch/workspace/security_open/superseding_indictment_whisper/FOSSILIZED_MONKEY_POLITICS(13).md
+    /home/hatch/workspace/security_open/superseding_indictment_whisper/FOSSILIZED_MONKEY_POLITICS.md
+    /home/hatch/workspace/user/files/FOSSILIZED_MONKEY_POLITICS.md
+    /home/hatch/workspace/user/files/FOSSILIZED_MONKEY_POLITICS_13.md
+    /home/hatch/workspace/user/files/FOSSILIZED_MONKEY_POLITICS_13__-_Copy.md
+    /home/hatch/workspace/user/files/FOSSILIZED_MONKEY_POLITICS_13__576_xf22.md
+    /home/hatch/workspace/user/files/FOSSILIZED_MONKEY_POLITICS_572_xdow.md
+    /home/hatch/workspace/user/files/FOSSILIZED_MONKEY_POLITICS_7_s22g.md
+    /home/hatch/workspace/user/files/Myth_as_Fossilized_Monkey_Politics_82_iv12.md
+    /home/hatch/workspace/user/files/Myth_as_Fossilized_Monkey_Politics_83_so9f.md
+
+40115 bytes  sha256 c5d8f9db94d03da7d111c975927ac15815a26762335e20a7e5c0ee717873438e  copies: 3
+    /home/hatch/workspace/user/files/myth-as-fossilized-monkey-politics_179_7cz3.md
+    /home/hatch/workspace/user/files/myth-as-fossilized-monkey-politics_234_sbk6.md
+    /home/hatch/workspace/user/files/myth-as-fossilized-monkey-politics_522_a4u3.md
+
+38801 bytes  sha256 bea6fbbe6e87b80c4a12898529c4b0781b7311208c88eecce384c3e6ffda2170  copies: 3
+    /home/hatch/workspace/user/files/MYTH_-_FOSSILIZED_MONKEY_POLITICS___Working_Master_71_gm8v.docx
+    /home/hatch/workspace/your_files/XML_Strip_Batch_06_Packet_2026-12-25/batch_06/0509__MYTH_-_FOSSILIZED_MONKEY_POLITICS___Working_Master_71_gm8v.docx
+    /home/hatch/workspace/your_files/XML_Strip_Batches_Staged/batch_06/0509__MYTH_-_FOSSILIZED_MONKEY_POLITICS___Working_Master_71_gm8v.docx
+
+38537 bytes  sha256 44386e163db0df8b7d944da3dbf0a8825e04faba0a2b20ac6dc50f533473a127  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_001s/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master
+
+38537 bytes  sha256 2a73e41c2b7daff5213e5dfaccf53665b151233a346eaeb6899591af18b2cca8  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_001_1Uoz/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master__vb4bc7e7c
+
+38537 bytes  sha256 0820fcd837b8cde85f863c201d58ae93b6fbcac90898f753303ef14492d32e90  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_002k/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master__v82925871
+
+38536 bytes  sha256 f1cd6a6ccc137f7b84c06819c1bb88438d6d78a7b6e15e09f2b99704232ac508  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_004m/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master__v0b177cf5
+
+38536 bytes  sha256 289bf9b902f0f66db9499d4e5599c6febc4e1896d8f0df2731e173ad8be345d7  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_001r/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master__vafe690cb
+
+38536 bytes  sha256 0c50431034fef6cdd8338d83782736b4cd1d209ed3d5d72055976c0eda8fe897  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_003f/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master__v6d9eb472
+
+38535 bytes  sha256 45e4f887b827400af3fb399981359b8aea1a2ad450c626c9d5ddf38c66d8cce1  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_003c/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master__v5e03ac1a
+
+38535 bytes  sha256 37f18875bae87615089a68cf13aa888ee55bea3353c0ebb4159e53f80b586208  copies: 3
+    /home/hatch/workspace/google-legal-153737624/extract_001aa/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master
+    /home/hatch/workspace/google-legal-153737624/extract_001z/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master__vac0083a4
+
+34739 bytes  sha256 2f4c67ff55a4e99f94d94d7822b1e6250ca1db75306898a648c2a9a011165d2f  copies: 1
+    /home/hatch/workspace/user/files/build_politics_docx.js
+
+29873 bytes  sha256 5a164703b5544a5136098d79b9d63c6e245d7efc7a23e1629575057b56178ec9  copies: 1
+    /home/hatch/workspace/user/files/politics-package-inspection.json
+
+26463 bytes  sha256 272b8ed7d65c55819d4dc00e4739e85cae2ceeefedfc82e7b276520a6d04f160  copies: 10
+    /home/hatch/workspace/google-legal-153737624/extract_001aa/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics (revisions 0-2)
+    /home/hatch/workspace/google-legal-153737624/extract_001r/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics (revisions 0-2)
+    /home/hatch/workspace/google-legal-153737624/extract_001z/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics (revisions 0-2)
+    /home/hatch/workspace/google-legal-153737624/extract_002k/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics (revisions 0-2)
+    /home/hatch/workspace/google-legal-153737624/extract_003l/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics (revisions 0-2)
+    /home/hatch/workspace/google-legal-153737624/extract_004m/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics (revisions 0-2)
+    /home/hatch/workspace/google-legal-153737624/extract_004w/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics (revisions 0-2)
+    /home/hatch/workspace/google-legal-153737624/extract_005j/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics (revisions 0-2)
+    /home/hatch/workspace/google-legal-153737624/extract_005q/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics (revisions 0-2)
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics (revisions 0-2)
+
+21915 bytes  sha256 b7b7ac3a07182e749b4588835e7804d2a79d10acaba04869fa29cd3c634881b7  copies: 2
+    /home/hatch/workspace/user/files/Politics-current-restored.docx
+    /home/hatch/workspace/user/files/Politics-current-restored__1.docx
+
+17137 bytes  sha256 752769c7f0d399ea22e8b32ecd691278c15349d377fe14b5bf92574a6101ea6e  copies: 3
+    /home/hatch/workspace/user/files/POLITICS_O-B-E_CONSTRAINT-DEMOTION_RUN___Retrospective_Calibration_Companion_v0.1_155_b5on.docx
+    /home/hatch/workspace/your_files/XML_Strip_Batch_07_Packet_2026-12-25/batch_07/0684__POLITICS_O-B-E_CONSTRAINT-DEMOTION_RUN___Retrospective_Calibration_Companion_v0..docx
+    /home/hatch/workspace/your_files/XML_Strip_Batches_Staged/batch_07/0684__POLITICS_O-B-E_CONSTRAINT-DEMOTION_RUN___Retrospective_Calibration_Companion_v0..docx
+
+17010 bytes  sha256 f0f81e6ea1a75fd95229d79133988b39562223ef6d90a6118d7c644339b5c823  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_001r/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1__v877eacb1
+
+17010 bytes  sha256 d5d12d3b5c51941fd849e9d4a9c10ebefd53638d2b2ed98604f672a854d9d4d8  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_005b/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1__vb39502e3
+
+17010 bytes  sha256 c1f8df14c6aafaf41a3909853e2cc6f43138bf639a683b1c55c03e5aecd87397  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_001_1Uoz/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1__vad4629b0
+
+17010 bytes  sha256 bd0dfc612b4e983b992a86456d72dd2a8a2d5af8e7177c878412591ada95409e  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_005/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1
+
+17010 bytes  sha256 8ba96f631b544c95ec5c467d3e32311c9cf0dc8010c05fad11a619657eec5277  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_001g/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1__vcdea080f
+
+17010 bytes  sha256 22148a643c08a4ee90e9a0b5d838d0db5934d6656fa0dbff3bc4920893be0024  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_005j/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1__v9279acc6
+
+17010 bytes  sha256 1d645b220af48d76088ac1e052471a86717ce621e2450513d1465bcdc3a0d1b9  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_002_1_cE/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1__v4962bd7e
+
+17010 bytes  sha256 0dc03f76a7d9c238f325f5249cf9f0771a7aa558c78cb35144a2ca9474e0cfb4  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_004m/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1__v2b61cafe
+
+16806 bytes  sha256 63a231c27deb70d4834427d865621634e65716be243c3f0b0ebdfa14a599a03f  copies: 10
+    /home/hatch/workspace/google-legal-153737624/extract_001aa/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_001g/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_001i/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_001u/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_001y/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_001z/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_002x/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_003h/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_004o/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS-info.json
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS-info.json
+
+16563 bytes  sha256 3545b127cedbe2170ac157be537777fc90ba14507b99bc938827fe6b0b0b937f  copies: 6
+    /home/hatch/workspace/drive-zips/work/Basket_Series_Canonical_Bundle/workspace/user/files/HUMAN_POLITICS___Working_Master.txt
+    /home/hatch/workspace/drive_check/second_share_hunt/pcc/Originals/Intake4/HUMAN POLITICS — Working Master.txt
+    /home/hatch/workspace/drive_open/Basket Series Canonical Bundle/workspace/user/files/HUMAN_POLITICS___Working_Master.txt
+    /home/hatch/workspace/intake/repos_2026-11-24_batch10/November-2026-shit--main/HUMAN POLITICS #U2014 Working Master.txt
+    /home/hatch/workspace/repos_mirror/Randomdump/HUMAN POLITICS — Working Master.txt
+    /home/hatch/workspace/user/files/HUMAN_POLITICS___Working_Master.txt
+
+16482 bytes  sha256 eae543a31923a358d1d45ae3e4e4a934c10ee1be2e497946b88039e85a62f99a  copies: 3
+    /home/hatch/workspace/drive-zips/work/Basket_Series_Canonical_Bundle/workspace/repos_mirror/Monkey_politics_triple_helix/human_politics_oct1626.md
+    /home/hatch/workspace/drive_open/Basket Series Canonical Bundle/workspace/repos_mirror/Monkey_politics_triple_helix/human_politics_oct1626.md
+    /home/hatch/workspace/repos_mirror/Monkey_politics_triple_helix/human_politics_oct1626.md
+
+15790 bytes  sha256 06ed7aa7318e18e3c5b2c47078a3b766380fc603805791c613e48036d296001c  copies: 1
+    /home/hatch/workspace/goals/geometry-research/files/Drive_Geometry_Archive_2026-10-23/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/HUMAN POLITICS — Working Master.txt
+
+14208 bytes  sha256 c07325bc8e451019da857d7ca5130ae6441723981c2b9f046d86a6185ef11fd3  copies: 6
+    /home/hatch/workspace/drive-zips/work/Basket_Series_Canonical_Bundle/workspace/repos_mirror/Politics_Myth_Scripts_Investigation/politics_master.md
+    /home/hatch/workspace/drive_open/Basket Series Canonical Bundle/workspace/repos_mirror/Politics_Myth_Scripts_Investigation/politics_master.md
+    /home/hatch/workspace/repos_mirror/Politics_Myth_Scripts_Investigation/politics_master.md
+    /home/hatch/workspace/user/files/politics_master.md
+    /home/hatch/workspace/user/files/politics_master_227_s7wv.md
+    /home/hatch/workspace/user/files/politics_master_566_5f84.md
+
+13259 bytes  sha256 0a1ac04c45863e8193fd5e9cf65e5515547ec1d9b0a61b1d4f7a09a0486dcedf  copies: 9
+    /home/hatch/workspace/google-legal-153737624/extract_001u/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_002k/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_003n/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_005/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_005c/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_005j/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_001_1Uoz/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS-info.json
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_005_1h0g/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS-info.json
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS-info.json
+
+12719 bytes  sha256 dc66379c124a2110e0ad6c58b4bee09a23f723ad21a0677e72c6135567825749  copies: 1
+    /home/hatch/workspace/goals/geometry-research/files/Drive_Geometry_Archive_2026-10-23/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/MYTH + FOSSILIZED MONKEY POLITICS — Working Master.txt
+
+12173 bytes  sha256 761ca638dce8e97047c3b99140eace55e0cf1c82221236a53ebec0c474d07df8  copies: 1
+    /home/hatch/workspace/user/files/politics-o-b-e-constraint-demotion-run-retrospective-calibration-companion-v0-1--925a3319.txt
+
+11986 bytes  sha256 3613b86e0259759d04059ddd183163e447b1883e9ddd9ee45e2f5e55db343b7a  copies: 4
+    /home/hatch/workspace/user/files/POLITICS_O-B-E_CONSTRAINT-DEMOTION_RUN___Retrospective_Calibration_Companion_v0.1_223_7ghq.txt
+    /home/hatch/workspace/user/files/POLITICS_O-B-E_CONSTRAINT-DEMOTION_RUN___Retrospective_Calibration_Companion_v0.1_30_b6hf.txt
+    /home/hatch/workspace/user/files/POLITICS_O-B-E_CONSTRAINT-DEMOTION_RUN___Retrospective_Calibration_Companion_v0.1_483_c19r.txt
+    /home/hatch/workspace/user/files/POLITICS_O-B-E_CONSTRAINT-DEMOTION_RUN___Retrospective_Calibration_Companion_v0.1_563_fil8.txt
+
+11985 bytes  sha256 1b2fd53b02b9ab120d3fa675e2153eac5cf9ebd488e208303e838d555dbdb721  copies: 5
+    /home/hatch/workspace/drive-zips/work/Basket_Series_Canonical_Bundle/workspace/user/files/POLITICS_O-B-E_CONSTRAINT-DEMOTION_RUN___Retrospective_Calibration_Companion_v0.1.txt
+    /home/hatch/workspace/drive_open/Basket Series Canonical Bundle/workspace/user/files/POLITICS_O-B-E_CONSTRAINT-DEMOTION_RUN___Retrospective_Calibration_Companion_v0.1.txt
+    /home/hatch/workspace/goals/geometry-research/files/Drive_Geometry_Archive_2026-10-23/Downloads/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1.txt
+    /home/hatch/workspace/repos_mirror/Randomdump/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1.txt
+    /home/hatch/workspace/user/files/POLITICS_O-B-E_CONSTRAINT-DEMOTION_RUN___Retrospective_Calibration_Companion_v0.1.txt
+
+11908 bytes  sha256 f8e8c7f97f38d0fd98c04deabfb77d80051d620736c6ec65fd220d52c51a90c5  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_002p/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics__v2dd9caeb
+
+11908 bytes  sha256 d994d8e813773faacbf0de89d901e1aae6a6563c0187e1067aa1d25be1db3666  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_005j/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics__v23bc857b
+
+11908 bytes  sha256 6dc04af15556ff76c2bf31bd23a78282aee2aa81cd71175408bbf1e03b508da0  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_001_1Uoz/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics__v5f383da5
+
+11908 bytes  sha256 65d182c40e3fdbc697cb97c1a8974d0191148498d035520510ea01674fb370cf  copies: 3
+    /home/hatch/workspace/google-legal-153737624/extract_003n/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics
+    /home/hatch/workspace/google-legal-153737624/extract_004o/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics
+
+11908 bytes  sha256 5ff446b82be7047a660b778022736e9f94677516685209810124b5a63a0fc54b  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_001g/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics__v50958b72
+
+11908 bytes  sha256 2d26f18a1d1f15e83882878be3aee4d1beb50d36d779ab81951df29212a6b7ad  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_005q/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics__v6648c602
+
+11908 bytes  sha256 035f128a63c06659ed759dc85ba83a6eddcc9d1289736c1964fb64a02a4039a8  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_004m/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Restoration Politics__vf16adfd0
+
+11647 bytes  sha256 ea352e096c884cf639e34c303d51dfb98a4eebffd72e1c2bb2fb95140ea33300  copies: 9
+    /home/hatch/workspace/drive-zips/work/Basket_Series_Canonical_Bundle/workspace/repos_mirror/Politics_Myth_Scripts_Investigation/politics_OBE_constraint.md
+    /home/hatch/workspace/drive_open/Basket Series Canonical Bundle/workspace/repos_mirror/Politics_Myth_Scripts_Investigation/politics_OBE_constraint.md
+    /home/hatch/workspace/repos_mirror/Politics_Myth_Scripts_Investigation/politics_OBE_constraint.md
+    /home/hatch/workspace/user/files/politics_OBE_constraint.md
+    /home/hatch/workspace/user/files/politics_OBE_constraint_224_pqus.md
+    /home/hatch/workspace/user/files/politics_OBE_constraint_225_1p2h.md
+    /home/hatch/workspace/user/files/politics_OBE_constraint_36_22un.md
+    /home/hatch/workspace/user/files/politics_OBE_constraint_564_gv42.md
+    /home/hatch/workspace/user/files/politics_OBE_constraint_569_ogjb.md
+
+11643 bytes  sha256 6b1bf57b8937abf2c5357d02bc71f63810779bd8d1e66434a2ffe8d523884648  copies: 1
+    /home/hatch/workspace/goals/geometry-research/files/Drive_Geometry_Archive_2026-10-23/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/HUMAN POLITICS/Sources and earlier versions/POLITICS O-B-E CONSTRAINT-DEMOTION RUN — Retrospective Calibration Companion v0.1.txt
+
+10509 bytes  sha256 4bd6e613e09d7d473373f0d747e580d50dfdab85e7833f5b3fe3011678c4b27f  copies: 6
+    /home/hatch/workspace/drive-zips/work/Basket_Series_Canonical_Bundle/workspace/repos_mirror/Politics_Myth_Scripts_Investigation/restoration_politics.md
+    /home/hatch/workspace/drive_open/Basket Series Canonical Bundle/workspace/repos_mirror/Politics_Myth_Scripts_Investigation/restoration_politics.md
+    /home/hatch/workspace/repos_mirror/Politics_Myth_Scripts_Investigation/restoration_politics.md
+    /home/hatch/workspace/user/files/restoration_politics.md
+    /home/hatch/workspace/user/files/restoration_politics_226_ah8s.md
+    /home/hatch/workspace/user/files/restoration_politics_565_louu.md
+
+8129 bytes  sha256 8496d0c0170d7d282e8603e5f2034752213dd3ddd891039cd4e6614560a8daf3  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_002p/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics__v41a703ff
+
+8129 bytes  sha256 69875d24b97e02dcf1ba2e3ed7d066f87743471e9b6795f285b3b2507fd87d8c  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_005c/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics__v3991f01d
+
+8129 bytes  sha256 5952e6b1ed5b7c04d7dd661680a15e2d30f5d36b6cd127123b170e2102e21889  copies: 3
+    /home/hatch/workspace/google-legal-153737624/extract_002d/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics
+    /home/hatch/workspace/google-legal-153737624/extract_005/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics
+
+8129 bytes  sha256 428251c15ea99e6fabf6206102ca765be454806d4335d5f4f80531f6fd51e7c5  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_004e/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics__v8744e264
+
+8129 bytes  sha256 2004fe0d27d9bf4614edf2023d100d490a2cae8b3f32d40c05ea69be7f80d07a  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_bundle_001_1Uoz/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics__v71bb626b
+
+8129 bytes  sha256 1be3dfd8b8472ea47e7fa76cc25917b67e42dd27ef42df918034c742bcf67596  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_001i/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics__vc940b7d0
+
+8129 bytes  sha256 00a9d71224c81f23f53f19711f7419204c6ddf6888a56f6ab73f44960b35e0db  copies: 2
+    /home/hatch/workspace/google-legal-153737624/extract_003f/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics
+    /home/hatch/workspace/google-legal-153737624/merged/Drive/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics__v69b552a1
+
+7683 bytes  sha256 89e0bd4a40eb0f5688b73db9532aedb581787c7408957a4880dbe025765c97b6  copies: 19
+    /home/hatch/workspace/drive-zips/work/Basket_Series_Canonical_Bundle/workspace/user/files/Politics-current-blank.docx
+    /home/hatch/workspace/drive_open/Basket Series Canonical Bundle/workspace/user/files/Politics-current-blank.docx
+    /home/hatch/workspace/drive_open/evidence-ledger-site-v26/evidence-ledger-site-v26/sources/62-Politics-current-blank.docx
+    /home/hatch/workspace/intake/repos_2026-11-24_batch5/Adversarial-review-2026-09-20/Politics-current-blank.docx
+    /home/hatch/workspace/intake/repos_2026-11-24_batch6/evidence-ledger-site-v26/sources/62-Politics-current-blank.docx
+    /home/hatch/workspace/security_open/ledger_v20/evidence-ledger-site-v20/sources/62-Politics-current-blank.docx
+    /home/hatch/workspace/security_open/ledger_v23/evidence-ledger-site-v23/sources/62-Politics-current-blank.docx
+    /home/hatch/workspace/user/files/62-Politics-current-blank_549_peo5.docx
+    /home/hatch/workspace/user/files/62-Politics-current-blank_607_45g6.docx
+    /home/hatch/workspace/user/files/P-Politics-trashed-current.docx
+    /home/hatch/workspace/user/files/Politics-current-blank.docx
+    /home/hatch/workspace/user/files/Politics-current-blank_411_bg5r.docx
+    /home/hatch/workspace/user/files/Politics-current-blank__1__416_rrgt.docx
+    /home/hatch/workspace/user/files/Politics_administration_investigation__230_crmt.docx
+    /home/hatch/workspace/user/files/Politics_administration_investigation__468_u1sp.docx
+    /home/hatch/workspace/user/files/Politics_administration_investigation__567_2dzq.docx
+    /home/hatch/workspace/user/files/evidence_ledger_site_v23/sources/62-Politics-current-blank.docx
+    /home/hatch/workspace/your_files/XML_Strip_Batch_08_Packet_2026-12-25/batch_08/0707__Politics-current-blank.docx
+    /home/hatch/workspace/your_files/XML_Strip_Batches_Staged/batch_08/0707__Politics-current-blank.docx
+
+3732 bytes  sha256 c0899de1b344e099ddda25746a03a85f1425618cb4b4c87cb6fef2a883424858  copies: 1
+    /home/hatch/workspace/user/files/politics-revision-link-check.json
+
+2928 bytes  sha256 98dafe5a074c683dd4954a4e45f7ef7bd0ee47360245a02fabf1c3036133147b  copies: 1
+    /home/hatch/workspace/user/files/politics-acquisition-receipt.json
+
+2840 bytes  sha256 323b2bccbf1f3dbcabddefc6265b5f339042191b6455527e41ef14790449c398  copies: 1
+    /home/hatch/workspace/repos_mirror/Multiple_Guess_Breh/Myth_as_Fossilized_Monkey_Politics.md
+
+2705 bytes  sha256 bb36f23b1d5b3682d91c641eacac44acfd07e85beea24cbfcd39ea430eb3e4c5  copies: 1
+    /home/hatch/workspace/repos_mirror/Politics_Myth_Scripts_Investigation/monkies_Matrix_Monkey_politics.md
+
+2683 bytes  sha256 ecf1a95d4c10edd0c7396c08e7a0a33946aa41f1482825869f8bcb56a821b878  copies: 1
+    /home/hatch/workspace/goals/geometry-research/files/Drive_Geometry_Archive_2026-10-23/PATTERN MONKEY — CAVE MAP/10 — ACTIVE PROJECTS/MYTH + MONKEY POLITICS/Sources and earlier versions/# Monkey Myth Matrix + Fossilized Monkey Politics.txt
+
+2139 bytes  sha256 d3adc64853c3a19be73243587c32674f7ac7be140140be7ad25c56ce49360a8e  copies: 1
+    /home/hatch/workspace/user/files/politics-decoded-object-check.json
+
